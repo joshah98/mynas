@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyNas Support</title>
+<meta name="description" content="Help for MyNas, the iPhone app that backs up photos to a device you own.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { color-scheme: light dark; --bg: #f8f7f5; --fg: #1b1b1f; --muted: #66645f; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0e0e11; --fg: #f0efed; --muted: #a3a19c; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.55 -apple-system, system-ui, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 .25rem; }
+  h2 { font-size: 1.15rem; margin: 2rem 0 .4rem; }
+  p, ul { margin: .5rem 0; } ul { padding-left: 1.25rem; } li { margin: .35rem 0; }
+  a { color: inherit; } img { border-radius: 14px; display: block; margin-bottom: 1rem; }
+  .muted { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<img src="icon.png" width="64" height="64" alt="">
+<h1>MyNas Support</h1>
+<p>MyNas backs up the photos and videos on your iPhone to a MyNas server you run at home, not to someone else's cloud.
+You need your own server to use the app.</p>
+
+<h2>Pairing doesn't work</h2>
+<ul>
+  <li>Connect the iPhone to the same Wi-Fi as your MyNas.</li>
+  <li>In iOS Settings, open Apps, then MyNas, and turn on <strong>Local Network</strong>.</li>
+  <li>Scan the code again. If someone replaced the pairing code, older ones stop working.</li>
+</ul>
+
+<h2>Photos aren't backing up</h2>
+<ul>
+  <li>Open the app and look at the <strong>Sync</strong> tab. It shows what is waiting and why.</li>
+  <li>Photos from before you paired are included only after you tap <strong>Sync All Photos</strong>.</li>
+  <li>If it says you gave access to selected photos only, choose <strong>Full Access</strong> in iOS Settings.</li>
+  <li>Open the app now and then. iOS decides if and when photos are sent in the background.</li>
+</ul>
+
+<h2>Getting a photo back</h2>
+<p>Deleted items stay in the trash for about 30 days. Open <strong>Settings</strong>, then <strong>Trash</strong>.</p>
+
+<h2>Contact</h2>
+<p>In the app, open <strong>Settings</strong>, then <strong>Report a Bug</strong>. Or
+<a href="https://github.com/joshah98/mynas/issues">ask a question on GitHub</a>. Questions there are public, so leave out anything private.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</main>
+</body>
+</html>
